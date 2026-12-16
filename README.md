@@ -79,7 +79,7 @@ The final model generated predictions for 30,000 test customers:
 
 ## Project Files
 
-- `liquidity_stress_prediction.ipynb` – Complete machine learning workflow, analysis and results.
+- `liquidity_stress_ML_Prediction.ipynb` – Complete machine learning workflow, analysis and results.
 
 ## Conclusion
 
