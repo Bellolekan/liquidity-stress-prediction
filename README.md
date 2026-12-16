@@ -87,4 +87,4 @@ This project demonstrates the application of machine learning to customer financ
 
 ## Author
 
-Machine Learning Project – Customer Liquidity Stress Prediction
+BELLO OLALEKAN GROUP 177: Machine Learning Project – Customer Liquidity Stress Prediction
